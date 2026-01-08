@@ -6,12 +6,6 @@ This is a project for the [2025 NIAID BRC AI Codeathon](https://www.bv-brc.org/b
 
 ---
 
-## Overview
-
-Leveraging high-performance retrieval-augmented generation (HiPerRAG) to extract and curate structured biological data for CEPI priority pathogens from the scientific literature.
-
----
-
 ## Project Themes
 
 - Automated Knowledge Extraction and Curation
@@ -24,15 +18,6 @@ Leveraging high-performance retrieval-augmented generation (HiPerRAG) to extract
 
 - **Name:** Ozan  
 - **Affiliation:** Argonne National Laboratory, BV-BRC  
-
-### Suggested Team Members and Roles (4–6 members)
-
-| Name               | Affiliation                 | Role / Expertise                   |
-| ------------------ | --------------------------- | ---------------------------------- |
-| Ozan               | Argonne National Laboratory | AI/ML Engineer, Data Curation Lead |
-| Arvind Ramanathan  | Argonne National Laboratory | Scientific Advisor                 |
-| BV-BRC Analysts    | –                           | Data integration and validation    |
-| CEPI collaborators | –                           | Priority Pathogen Data Alignment   |
 
 ---
 
